@@ -1,0 +1,20 @@
+# Private files: never publish these
+cv-details.md
+*.pdf
+*.doc
+*.docx
+.env
+.env.*
+
+# Local tools and working notes
+.claude/
+.vscode/
+README.md
+
+# System and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.bak
+*.tmp
